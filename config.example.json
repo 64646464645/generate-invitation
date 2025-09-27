@@ -1,0 +1,18 @@
+{
+  "year": 2025,
+  "month": 9,
+  "day": 27,
+  "hour": 18,
+  "minute": 0,
+  "location": "示例地点",
+  "contactName": "示例联系人",
+  "contactPhone": "12345678901",
+  "recipient": "各位同仁",
+  "replyDeadlineHour": 16,
+  "replyDeadlineMinute": 0,
+  "serialNumber": 1,
+  "purpose": "为增进交流、促进协作",
+  "restaurantType": "木桶饭",
+  "additionalNotes": "",
+  "outputDir": "invitations"
+}

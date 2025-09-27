@@ -1,0 +1,29 @@
+{
+  "name": "generate-invitation",
+  "version": "1.0.0",
+  "description": "A CLI tool to generate formal dinner invitation letters",
+  "main": "dist/generateInvitation.js",
+  "bin": {
+    "generate-invitation": "dist/generateInvitation.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/generateInvitation.js",
+    "dev": "ts-node src/generateInvitation.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "invitation",
+    "cli",
+    "typescript",
+    "dinner"
+  ],
+  "author": "您的名字",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {}
+}
